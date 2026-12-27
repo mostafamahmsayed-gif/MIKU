@@ -1,0 +1,17 @@
+# Import-derived inventory; unpinned and not environment-tested.
+httpx
+huggingface-hub
+joblib
+matplotlib
+numpy
+pandas
+requests
+safetensors
+scipy
+scikit-learn
+soundfile
+speechbrain
+threadpoolctl
+torch
+torchaudio
+transformers
